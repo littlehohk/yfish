@@ -12,7 +12,8 @@ This mobile-friendly virtual aquarium is adapted from the ESP32 [CYD-Aquarium](h
 
 ### How to play
 
-- **Tap the water** to release one pellet for the golden minnow. After surviving seven days, it becomes a golden sea snake and eats small living fish instead.
+- **Tap the water** to release one pellet for the golden minnow. After surviving seven days, it becomes a golden sea dragon. Tap the water to release a small yellow fish. The aquarium holds up to three at a time.
+- **Watch the hunt.** Yellow fish swim slightly faster than the dragon and steer away from its head. The dragon leads with its head and curls its body and tail through each turn, cutting across the prey’s path to catch it.
 - **Swipe inside the aquarium** to play or scare the animal.
 - **AirCon** cools the tank; **Heater** warms it. Only one operates at a time. Tap an active control again to turn it off.
 - **Light** toggles the aquarium lamp and counts as one play action. With the lamp off, the aquarium follows day/night brightness for the selected location.
@@ -33,9 +34,9 @@ This mobile-friendly virtual aquarium is adapted from the ESP32 [CYD-Aquarium](h
 | Extreme boredom | Boredom above 4.7: immediate death |
 | Hypothermia | Water below 14°C continuously for 30 minutes |
 | Hyperthermia | Water above 28°C continuously for 30 minutes |
-| Transformation | After seven days of survival, the minnow becomes a golden sea snake |
+| Transformation | After seven days of survival, the minnow becomes a golden sea dragon |
 
-The exact thresholds are strict: values equal to 0.2 or 4.7 are safe. Food dropped behind the creature takes three seconds to be noticed; uneaten food sinks and disappears.
+The exact thresholds are strict: values equal to 0.2 or 4.7 are safe. Pellets dropped behind the golden minnow take three seconds to be noticed. Uneaten pellets sink and disappear. Yellow fish keep swimming until caught, and a catch frees up a slot for another fish.
 
 AirCon cools at 1°C per 30 minutes; the heater warms at 1.5°C per 30 minutes. With both off, the tank approaches its natural temperature target at 0.2°C per five minutes. The natural target depends on the outdoor temperature: above 30°C, subtract 6°C; above 22°C through 30°C, subtract 3°C; from 16°C through 22°C, use outdoor temperature; from 8°C to below 16°C, add 3°C; below 8°C, add 6°C.
 
@@ -55,7 +56,8 @@ To publish: in **Settings → Pages**, select **Deploy from a branch**, branch *
 
 本遊戲改編自 ESP32 CYD 水族箱，適合在 iPhone 的 Brave、Safari，以及電腦瀏覽器遊玩。頁面頂部設有 **繁體中文 / English** 語言切換按鈕，遊戲進行期間可隨時更改語言，毋須重新載入頁面或重新養魚。
 
-- **輕觸水面：** 為金色小魚投下一粒飼料。小魚存活七天後，會變成金色海蛇，屆時改以小活魚餵食。
+- **輕觸水面：** 為金色小魚投下一粒飼料。小魚存活七天後會變成金色海龍。屆時輕觸水面可放出一條黃色小魚，水族箱內同時最多有三條。
+- **觀察海龍捕食：** 黃色小魚游得比海龍稍快，並會避開牠的頭部。海龍轉向時先轉頭，身體和尾巴隨後彎過來，藉此從小魚的游動路線前方截住牠。
 - **在水族箱內滑動：** 與魚兒玩耍，或令牠受驚游開。
 - **冷氣：** 降低水溫；**暖水器：** 提高水溫。兩者不可同時運作，再次按下已啟動的按鈕即可關閉。
 - **燈光：** 開關照明燈，每次有效切換均計作一次玩耍。關燈後，水族箱會按照所選城市的晝夜變化調節亮度。
@@ -76,9 +78,9 @@ To publish: in **Settings → Pages**, select **Deploy from a branch**, branch *
 | 極度無聊 | 無聊指數高於 4.7，立即死亡 |
 | 失溫 | 水溫連續 30 分鐘低於 14°C |
 | 高溫 | 水溫連續 30 分鐘高於 28°C |
-| 進化 | 小魚存活滿七天後變成金色海蛇 |
+| 進化 | 小魚存活滿七天後變成金色海龍 |
 
-**注意：** 指數剛好等於 0.2 或 4.7 時仍然安全。投在魚兒身後的食物須三秒後才會被察覺；未被吃掉的食物會下沉並消失。
+**注意：** 指數剛好等於 0.2 或 4.7 時仍然安全。投在金色小魚身後的飼料須三秒後才會被察覺。未被吃掉的飼料會下沉並消失。黃色小魚會繼續游動，海龍每捕獲一條，便可再放入一條。
 
 冷氣每 30 分鐘降溫 1°C，暖水器每 30 分鐘升溫 1.5°C。兩者關閉時，水溫每五分鐘以 0.2°C 的速度接近自然目標水溫。自然目標水溫依戶外氣溫而定：高於 30°C 則減 6°C；高於 22°C 至 30°C 則減 3°C；16°C 至 22°C 與戶外相同；8°C 至低於 16°C 則加 3°C；低於 8°C 則加 6°C。
 
