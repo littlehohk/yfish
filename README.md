@@ -13,7 +13,7 @@ This mobile-friendly virtual aquarium is adapted from the ESP32 [CYD-Aquarium](h
 ### How to play
 
 - **Tap the water** to release one pellet for the golden minnow. After surviving seven days, it becomes a golden sea dragon. Tap the water to release a small yellow fish. The aquarium holds up to three at a time.
-- **Watch the hunt.** Yellow fish swim slightly faster than the dragon and steer away from its head. The dragon leads with its head and curls its body and tail through each turn, cutting across the prey’s path to catch it.
+- **Watch the hunt.** Yellow fish swim slightly faster than the dragon and steer away from its head. The fish being chased doubles its speed when the dragon’s mouth comes within about one fish length, then returns to its usual speed once it gets farther away. The dragon leads with its head and curls its body and tail through each turn, cutting across the prey’s path to catch it.
 - **Swipe inside the aquarium** to play or scare the animal.
 - **AirCon** cools the tank; **Heater** warms it. Only one operates at a time. Tap an active control again to turn it off.
 - **Light** toggles the aquarium lamp and counts as one play action. With the lamp off, the aquarium follows day/night brightness for the selected location.
@@ -57,7 +57,7 @@ To publish: in **Settings → Pages**, select **Deploy from a branch**, branch *
 本遊戲改編自 ESP32 CYD 水族箱，適合在 iPhone 的 Brave、Safari，以及電腦瀏覽器遊玩。頁面頂部設有 **繁體中文 / English** 語言切換按鈕，遊戲進行期間可隨時更改語言，毋須重新載入頁面或重新養魚。
 
 - **輕觸水面：** 為金色小魚投下一粒飼料。小魚存活七天後會變成金色海龍。屆時輕觸水面可放出一條黃色小魚，水族箱內同時最多有三條。
-- **觀察海龍捕食：** 黃色小魚游得比海龍稍快，並會避開牠的頭部。海龍轉向時先轉頭，身體和尾巴隨後彎過來，藉此從小魚的游動路線前方截住牠。
+- **觀察海龍捕食：** 黃色小魚游得比海龍稍快，並會避開牠的頭部。當海龍的嘴靠近至約一條小魚的身長時，被追的小魚會以平常兩倍的速度游開，拉開距離後便回復平常的速度。海龍轉向時先轉頭，身體和尾巴隨後彎過來，藉此從小魚的游動路線前方截住牠。
 - **在水族箱內滑動：** 與魚兒玩耍，或令牠受驚游開。
 - **冷氣：** 降低水溫；**暖水器：** 提高水溫。兩者不可同時運作，再次按下已啟動的按鈕即可關閉。
 - **燈光：** 開關照明燈，每次有效切換均計作一次玩耍。關燈後，水族箱會按照所選城市的晝夜變化調節亮度。
